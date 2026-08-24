@@ -12,4 +12,4 @@
 **Можно ли без ИИ-провайдера?**  
 Да, в режиме шаблонов.
 
-Остальные вопросы — в [общем FAQ](https://telegain-guides.github.io/faq/) и [полном руководстве](https://telegain-guides.github.io/modules/neurocommenting/).
+Остальные вопросы — в [общем FAQ](https://teletraff-guides.github.io/faq/) и [полном руководстве](https://teletraff-guides.github.io/modules/neurocommenting/).

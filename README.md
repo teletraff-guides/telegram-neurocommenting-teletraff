@@ -1,8 +1,8 @@
-# Нейрокомментинг Telegram в TeleGain
+# Нейрокомментинг Telegram в TeleTraff
 
 Модуль оставляет комментарии под **новыми** постами выбранных каналов от ваших аккаунтов. Вы задаёте источники, правило отбора и инструкцию для текста — панель следит за публикациями и комментирует подходящие.
 
-**[Полное руководство →](https://telegain-guides.github.io/modules/neurocommenting/)**  ·  **[Официальная страница модуля →](https://telegain.net/ru/modules/neurocommenting)**
+**[Полное руководство →](https://teletraff-guides.github.io/modules/neurocommenting/)**  ·  **[Официальная страница модуля →](https://teletraff.com/ru/modules/neurocommenting)**
 
 ---
 
@@ -47,19 +47,19 @@
 
 ## Связанные модули
 
-- [Прогрев аккаунтов](https://github.com/telegain-guides/telegram-account-warmup-telegain)
-- [Парсеры](https://github.com/telegain-guides/telegram-parser-telegain)
-- [Нейрочат](https://github.com/telegain-guides/telegram-ai-chat-telegain)
-- [Прокси-центр](https://github.com/telegain-guides/telegram-proxy-manager-telegain)
+- [Прогрев аккаунтов](https://github.com/teletraff-guides/telegram-account-warmup-teletraff)
+- [Парсеры](https://github.com/teletraff-guides/telegram-parser-teletraff)
+- [Нейрочат](https://github.com/teletraff-guides/telegram-ai-chat-teletraff)
+- [Прокси-центр](https://github.com/teletraff-guides/telegram-proxy-manager-teletraff)
 
 ## Документация
 
-- [Полное руководство по модулю](https://telegain-guides.github.io/modules/neurocommenting/)
-- [Каталог всех модулей](https://telegain-guides.github.io/modules/)
-- [Диагностика запусков](https://telegain-guides.github.io/troubleshooting/)
-- [Ответственное использование](https://telegain-guides.github.io/responsible-use/)
+- [Полное руководство по модулю](https://teletraff-guides.github.io/modules/neurocommenting/)
+- [Каталог всех модулей](https://teletraff-guides.github.io/modules/)
+- [Диагностика запусков](https://teletraff-guides.github.io/troubleshooting/)
+- [Ответственное использование](https://teletraff-guides.github.io/responsible-use/)
 
 ---
 
-TeleGain — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
+TeleTraff (ТелеТрафф) — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
 и не является официальным продуктом мессенджера. Telegram — товарный знак своего правообладателя.

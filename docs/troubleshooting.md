@@ -1,6 +1,6 @@
 # Диагностика: Нейрокомментинг Telegram
 
-Ситуации, с которыми чаще всего обращаются по этому модулю. Общая диагностика запусков — в [документации](https://telegain-guides.github.io/troubleshooting/).
+Ситуации, с которыми чаще всего обращаются по этому модулю. Общая диагностика запусков — в [документации](https://teletraff-guides.github.io/troubleshooting/).
 
 ## Комментариев нет совсем
 
@@ -14,4 +14,4 @@
 
 Комментарии у цели закрыты или аккаунт исчерпал дневной лимит.
 
-Подробный разбор шагов — в [полном руководстве](https://telegain-guides.github.io/modules/neurocommenting/).
+Подробный разбор шагов — в [полном руководстве](https://teletraff-guides.github.io/modules/neurocommenting/).
